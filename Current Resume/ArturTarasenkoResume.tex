@@ -20,6 +20,12 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+
+%  fmtutil-user --cnffile /usr/share/texlive/texmf-dist/web2c/fmtutil.cnf --byfmt pdflatex
+
+
+
+
 %----------------------------------------------------------------------------------------
 %	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
 %----------------------------------------------------------------------------------------
@@ -86,75 +92,12 @@
 %	CURRICULUM VITAE
 %----------------------------------------------------------------------------------------
 \makecvtitle % Print the CV title
-%----------------------------------------------------------------------------------------
-%	WORK EXPERIENCE SECTION
-%----------------------------------------------------------------------------------------
 
-\section{Professional Experience}
-%\cventry{March 2021 - January 2022}{Software Engineer}{\textsc{Itential, Inc.}}{Atlanta, GA}{}{
-\cventry{March 2022 - March 2024}{Software Engineer III (L4)}{Google}{Atlanta, GA}{Play Analytics Engineering Productivity}{
-\begin{itemize}
-\item Launched Java-based language-agnostic database schema minimization tool for unit tests
-\begin{itemize}
-\item Reduced unit test runtime by up to 34\%, dropped test flake rate by up to 93\%
-\item Led demos and seminars across Google Play Analytics org and wrote documentation on tool usage
-\item Solved common testing issue, adopted by teams outside of Google Play less than one month after release
-\item Added to company-wide utilities for F1, Google's in-house distributed SQL database
-\end{itemize}
-\item Trained in interviewing candidates for Google's onsite interviews
-\item  Coached and mentored junior engineers through technical hurdles and team communication challenges
-\item Constructed end-to-end testing for Java-based data analytics pipelines, reducing development time
-\begin{itemize}
-\item Mocked service endpoints and GCP Spanner databases to run test hermetically
-\end{itemize}
-\item Produced data-diffing tool for filtered data to ensure privacy compliance
-\begin{itemize}
-\item Prepared developers for downstream data changes resulting from EU Digital Markets Act enforcement
-\end{itemize}
-\end{itemize}}
 
-\cventry{March 2021 - January 2022}{Software Engineer}{Itential}{Atlanta, GA}{Labs}{
-\begin{itemize}
-\item Operated within R\&D team to build Single Sign-On from Itential's new cloud offering to a learning portal
-\begin{itemize}
-\item Created AWS Lambda service to verify user stored credentials against Keycloak IAM instance
-\item Added additional Lambda service to generate temporary sign-in link to redirect to the learning portal
-\item Orchestrated the two services to create an API endpoint with AWS API Gateway
-%\item Led developers in being first to use these AWS tools and providing documentation on their usage
-\end{itemize}
-\item Expanded core product's second-gen version of extensions with new features and improvements 
-\begin{itemize}
-\item Enabled users to use SSL options for accessing APIs
-\item Improved readability of API import errors, where previously errors wouldn't even mention line numbers
-\end{itemize}
-\end{itemize}}
 
-\cventry{June 2018 - March 2021}{Software Engineer}{Microsoft}{Redmond, WA}{Office Developer Extensibility}{
-\begin{itemize}
-\item Built sophisticated linting tool to guide best-practices while developing with Office.js
-\begin{itemize}
-\item Dynamically constructs call graph of file to accommodate complex code structures
-\item Implemented Typescript-ESLint for ease of integration for other developers
-\item Leveraged Typescript AST format to call out improper function calls
-\end{itemize}
-\item Produced tool to convert JavaScript unit tests written in one API format to another
-\begin{itemize}
-%\item Utilized Typescript Compiler API to parse through tests in old format
-\item Replaced code statements with equivalent new format statements based on syntax patterns
-\item Overhauled thousands of tests written with varied styles to new format
-\end{itemize}
-\item Composed automated performance testing suite for developers to track performance of Office.js
-\begin{itemize}
-\item Leveraged Mocha, Node.js, and XPerf to track CPU and memory usage, disk IO, and time
-\item Generated final report file parsed for analysis by PowerBI
-\item Developed for extensibility, so others can write custom scenarios for testing
-\end{itemize}
-\item Collaborated with Office Native Runtime team to create testing tools and resolve C++ bugs
-\item Instrumented Office.js with telemetry to track performance gains with real-time report in Power BI
-% \begin{itemize}
-% \item Displayed data with real-time report in Power BI
-% \end{itemize}
-\end{itemize}}
+
+
+
 
 %----------------------------------------------------------------------------------------
 %	COMPUTER SKILLS SECTION
@@ -162,9 +105,113 @@
 
 \section{Skills}
 
-\cvitem{}{Java, Python, JavaScript, TypeScript, Node.js, Go, GCP, GCP Spanner, Protocol Buffers, gRPC, Guice, Guava, AWS, AWS Lambda Functions, AWS S3, MongoDB, NoSQL, Kubernetes, React, React Native, HTTP, JSON, XML, Mocha, Bazel, Serverless, ESLint, Typescript-ESLint, \texttt{C\#}, ASP.NET, AngularJS, SQL, C, Git, Linux, Windows, Autodesk Inventor, AutoCAD, LaTeX, Russian}
+\cvitem{Languages}{Java, Python, PHP, JavaScript, TypeScript, Go, SQL, NoSQL, C, C\texttt{\#}}
+\cvitem{Infra}{AWS (DynamoDB, CDK, Lambda, S3), GCP (Spanner, BigQuery), Terraform, Kubernetes, Docker}
+\cvitem{Eventing}{Apache Pulsar, Apache Kafka, Protocol Buffers, gRPC, MongoDB}
+\cvitem{Frameworks}{Spring Boot, Node.js, React, React Native, ASP.NET, AngularJS}
+\cvitem{Testing}{Mocha, Bazel, ESLint, Puppeteer, Typescript-ESLint, Mockito}
+\cvitem{Other}{AI-assisted development (Claude, Cursor), MCP, Git, JIRA, Linux, Russian}
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Professional Experience}
+%\cventry{March 2021 - January 2022}{Software Engineer}{\textsc{Itential, Inc.}}{Atlanta, GA}{}{
+\cventry{May 2024 - May 2026}{Senior Software Engineer}{Intuit Mailchimp}{Atlanta, GA}{Messaging Platform}{
+\begin{itemize}
+	\item Tech lead for anti-spam legal compliance tooling, preventing significant legal liability for high value customer
+	\begin{itemize}
+		\item Violations have average legal cost of \$50K per text, and this customer routinely sends 100,000+ texts
+		\item Coordinated with Privacy/Legal teams to ensure sufficient client protection from known prior litigators
+		\item Built Lambda to store phone numbers of known serial litigators in DynamoDB
+		\item Added logic to phone number subscription and text message delivery backends to check against this database
+		\item Provisioned GCP Cloud Task to unsubscribe phone numbers if there is a match with known serial litigator
+	\end{itemize}
+	\item Tech lead for new text messaging API built with Amazon Web Services to replace legacy service in GCP
+	\begin{itemize}
+		\item Applied spec-first workflow to AI-assisted development for shared contract in human and AI reviews
+		\item Authored spec outlining how texts are made in API contract, stored in DynamoDB, and handled by Pulsar
+		\item Built CRUD service in Spring Boot 3 to work alongside legacy process silently, allowing for smooth switchover
+	\end{itemize}
+	\item Drove legacy-to-current email editor migration tool from R\&D stage to available publicly for customers
+	\begin{itemize}
+		\item Built translation layer between email formats to help move customers to newer email design editor
+		\item Improved speed of testing 8x, allowing for checking 20k+ test cases for pixel-by-pixel image similarity
+		\item Contributed to GCP-based cloud benchmark tooling rollout, including testing, devops, and Slack integration
+		\item Benchmarking uncovered 30+ client-breaking bugs in main email editor, leading to fixes for all customers
+	\end{itemize}
+	\item Built and maintained Splunk dashboards to update team and leadership on project progress and issues
+	\item Pioneered using AI to analyze on-call issues, identify recurring root-cause patterns, and generate targeted fixes
+\end{itemize}}
+
+
+\cventry{March 2022 - March 2024}{Software Engineer III (L4)}{Google}{Atlanta, GA}{Play Analytics Engineering Productivity}{
+	\begin{itemize}
+		\item Launched Java-based language-agnostic database schema minimization tool for unit tests
+		\begin{itemize}
+			\item Reduced unit test runtime by up to 34\%, dropped test flake rate by up to 93\%
+			\item Led demos and seminars across Google Play Analytics org and wrote documentation on tool usage
+			\item Solved recurring testing pain-point, adopted by teams outside of Google Play under one month after release
+			\item Added to company-wide utilities for F1, Google's in-house distributed SQL database
+		\end{itemize}
+			\item Trained in interviewing candidates for Google's onsite interviews
+			\item  Coached and mentored junior engineers through technical hurdles and team communication challenges
+			\item Constructed end-to-end testing for Java-based data analytics pipelines, reducing development time
+		\begin{itemize}
+			\item Mocked service endpoints and GCP Spanner databases to run test hermetically
+		\end{itemize}
+			\item Produced data-diffing tool for filtered data to ensure privacy compliance
+		\begin{itemize}
+			\item Prepared developers for downstream data changes resulting from EU Digital Markets Act enforcement
+		\end{itemize}
+\end{itemize}}
 
 \pagebreak
+
+
+
+\cventry{March 2021 - January 2022}{Software Engineer}{Itential}{Atlanta, GA}{Labs}{
+	\begin{itemize}
+		\item Operated within R\&D team to build Single Sign-On from Itential's new cloud offering to a learning portal
+		\begin{itemize}
+			\item Created AWS Lambda service to verify user stored credentials against Keycloak IAM instance
+			\item Added additional Lambda service to generate temporary sign-in link to redirect to the learning portal
+			\item Orchestrated the two services to create an API endpoint with AWS API Gateway
+			%\item Led developers in being first to use these AWS tools and providing documentation on their usage
+		\end{itemize}
+		\item Expanded core product's second-gen version of extensions with new features and improvements 
+		\begin{itemize}
+			\item Enabled users to use SSL options for accessing APIs
+			\item Improved readability of API import errors, where previously errors wouldn't even mention line numbers
+		\end{itemize}
+\end{itemize}}
+
+\cventry{June 2018 - March 2021}{Software Engineer}{Microsoft}{Redmond, WA}{Office Developer Extensibility}{
+	\begin{itemize}
+		\item Built sophisticated linting tool to guide best-practices while developing with Office.js
+		\begin{itemize}
+			\item Dynamically constructs call graph of file to accommodate complex code structures
+			\item Implemented Typescript-ESLint for ease of integration for other developers
+			\item Leveraged Typescript AST format to call out improper function calls
+		\end{itemize}
+		\item Produced tool to convert JavaScript unit tests written in one API format to another
+		\begin{itemize}
+			%\item Utilized Typescript Compiler API to parse through tests in old format
+			\item Replaced code statements with equivalent new format statements based on syntax patterns
+			\item Overhauled thousands of tests written with varied styles to new format
+		\end{itemize}
+		\item Composed automated performance testing suite for developers to track performance of Office.js
+		\begin{itemize}
+			\item Leveraged Mocha, Node.js, and XPerf to track CPU and memory usage, disk IO, and time
+			\item Generated final report file parsed for analysis by PowerBI
+			\item Developed for extensibility, so others can write custom scenarios for testing
+		\end{itemize}
+		\item Collaborated with Office Native Runtime team to create testing tools and resolve C++ bugs
+		\item Instrumented Office.js with telemetry to track performance gains with real-time report in Power BI
+		% \begin{itemize}
+			% \item Displayed data with real-time report in Power BI
+			% \end{itemize}
+\end{itemize}}
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION SECTION
@@ -173,13 +220,13 @@
 \section{Education}
 
 %\cventry{2015 - 2018}{Bachelor of Computer Science}{Georgia Institute of Technology}{}{\textit{GPA: 3.38}}{
-\cventry{August 2015 - May 2018}{Bachelor of Computer Science}{Georgia Institute of Technology}{Atlanta, GA}{}{
+\cventry{August 2015 - May 2018}{Bachelor of Science in Computer Science}{Georgia Institute of Technology}{Atlanta, GA}{}{
 \begin{itemize}
 %\item Major GPA: 3.12, Overall GPA: 3.09
 \item Specializations in Theory and Intelligence
 \item Honors Program
 \item Semester study abroad at Hong Kong University of Science and Technology
-\item Graduated one year early
+%\item Graduated one year early
 %\item Won Most Scalable and Ready for Market Hack at HackGT
 %\item Relevant Coursework
 %\begin{itemize}
@@ -211,36 +258,36 @@
 %     \end{itemize}
 % }
 
-\section{Internships}
+%\section{Internships}
 
 %\cventry{Summer 2017}{Techstar Intern}{\textsc{Ultimate Software}}{Weston, Florida}{}{
-\cventry{May 2017 - August 2017}{Software Engineering Intern}{Ultimate Software}{Weston, FL}{}{
-\begin{itemize}
-\item Improved payroll tax management suite that managed, calculated, and e-filed for clients
+%\cventry{May 2017 - August 2017}{Software Engineering Intern}{Ultimate Software}{Weston, FL}{}{
+%\begin{itemize}
+%\item Improved payroll tax management suite that managed, calculated, and e-filed for clients
 % \begin{itemize}
 % \item Managed, calculated, and e-filed payroll tax for clients
 % \item Operated for all layers of federal, state, and local tax
 % \end{itemize}
-\item Embedded alongside full-time developers in Kanban Agile environment
+%\item Embedded alongside full-time developers in Kanban Agile environment
 % \begin{itemize}
 % \item Code sent to production
 % \item Visual Studio 2017, TeamCity, JIRA in workflow
 % \end{itemize}
-\item Full-stack with \texttt{C\#} for frontend and tax logic and SQL backend
+%\item Full-stack with \texttt{C\#} for frontend and tax logic and SQL backend
 %\begin{itemize}
 %\item \texttt{C\#} for frontend and tax logic
 %\item SQL backend
 %\end{itemize}
-\end{itemize}}
+%\end{itemize}}
 
 %\cventry{Summer 2016}{Intern}{\textsc{The Home Depot}}{Marietta, Georgia}{}{
-\cventry{May 2016 - August 2016}{Software Engineering Intern}{The Home Depot}{Marietta, GA}{}{
-\begin{itemize}
-\item Replaced costly manual faxing between attorneys with Angular web app supplier onboarding tool
-\begin{itemize}
-\item Saved over \$100,000 per year and adopted by every single supplier for The Home Depot
-\end{itemize}
-\item Replaced COBOL finance tool with Angular web app using microservice architecture
+%\cventry{May 2016 - August 2016}{Software Engineering Intern}{The Home Depot}{Marietta, GA}{}{
+%\begin{itemize}
+%\item Replaced costly manual faxing between attorneys with Angular web app supplier onboarding tool
+%\begin{itemize}
+%\item Saved over \$100,000 per year and adopted by every single supplier for The Home Depot
+%\end{itemize}
+%\item Replaced COBOL finance tool with Angular web app using microservice architecture
 % \begin{itemize}
 % \item Decreased human error through automation
 % \end{itemize}
@@ -250,13 +297,13 @@
 % \item Implemented AngularJS, Java, and DB2 in a test-driven development environment
 % \item Tested continuously with strict test-driven development
 % \end{itemize}
-\item Implemented AngularJS, Java, and DB2 in a test-driven development environment
+%\item Implemented AngularJS, Java, and DB2 in a test-driven development environment
 % \item AngularJS frontend, Java middleware, and DB2 backend
 %\begin{itemize}
 %\item AngularJS frontend
 %\item Java and DB2 backend
 %\end{itemize}
-\end{itemize}}
+%\end{itemize}}
 
 %\cventry{2014 - 2015}{Intern}{\textsc{ROKA/Blind Fox Studio}}{Marietta, Georgia}{}{
 %\begin{itemize}
