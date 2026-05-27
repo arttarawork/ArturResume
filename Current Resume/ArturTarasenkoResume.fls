@@ -171,13 +171,6 @@ INPUT ./ArturTarasenkoResume.out
 OUTPUT ArturTarasenkoResume.out
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmss17.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmssbx10.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-ppl.cfg
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-ppl.cfg
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-ppl.cfg
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/tex-gyre/ts1qpl.fd
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/tex-gyre/ts1qpl.fd
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/tex-gyre/ts1qpl.fd
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/tex-gyre/ts1-qplr.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
@@ -212,15 +205,8 @@ INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmtt12.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmsso12.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmss10.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/marvosym/umvs.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-mvs.cfg
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-mvs.cfg
-INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-mvs.cfg
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmss12.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmssbx10.tfm
 INPUT /usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc
 INPUT ArturTarasenkoResume.aux
 INPUT ./ArturTarasenkoResume.out
 INPUT ./ArturTarasenkoResume.out
@@ -230,5 +216,3 @@ INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss17.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso12.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt12.pfb
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/marvosym/marvosym.pfb
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qplr.pfb

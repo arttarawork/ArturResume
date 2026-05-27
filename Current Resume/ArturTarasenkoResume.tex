@@ -55,12 +55,14 @@
 % All information in this block is optional, comment out any lines you don't need
 \title{Software Engineer}
 \address{US Citizen}{ }
-\fax{linkedin.com/in/arturtarasenko/}
+\fax{linkedin.com/in/arturtarasenko}
 \email{arttarawork@gmail.com}
 \mobile{+1 (678) 549 9345}
 \extrainfo{github.com/arttarawork }
 \renewcommand*{\mobilesymbol}{}
 \renewcommand*{\emailsymbol}{}
+\renewcommand*{\labelitemi}{-}
+\renewcommand*{\labelitemii}{-}
 
 %----------------------------------------------------------------------------------------
 
@@ -107,12 +109,12 @@
 
 \section{Skills}
 
-\cvitem{Languages}{Java, Python, PHP, JavaScript, TypeScript, Go, SQL, NoSQL, C, C\texttt{\#}}
-\cvitem{Infra}{AWS (DynamoDB, CDK, Lambda, S3), GCP (Spanner, BigQuery), Terraform, Kubernetes, Docker}
+\cvitem{Languages}{Java, Python, PHP, JavaScript, TypeScript, Go, SQL, NoSQL, C\texttt{\#}}
+\cvitem{Infra}{Amazon Web Services (DynamoDB, CDK, Lambda, S3, API Gateway), Google Cloud Platform (Spanner, BigQuery), Terraform, Splunk, Argo CD, Jenkins, Kubernetes, Docker}
 \cvitem{Eventing}{Apache Pulsar, Apache Kafka, Protocol Buffers, gRPC, MongoDB}
-\cvitem{Frameworks}{Spring Boot, Node.js, React, React Native, ASP.NET, AngularJS}
+\cvitem{Frameworks}{Spring Boot, Node.js, React, ASP.NET, AngularJS}
 \cvitem{Testing}{Mocha, Bazel, ESLint, Puppeteer, Typescript-ESLint, Mockito}
-\cvitem{Other}{AI-assisted development (Claude, Cursor), MCP, Git, JIRA, Linux, Russian}
+\cvitem{Other}{AI-assisted development (Claude, Cursor), MCP, Git, JIRA, Linux, Bilingual (English/Russian)}
 %----------------------------------------------------------------------------------------
 %	WORK EXPERIENCE SECTION
 %----------------------------------------------------------------------------------------
@@ -123,27 +125,29 @@
 \begin{itemize}
 	\item Tech lead for anti-spam legal compliance tooling, preventing significant legal liability for high value customer
 	\begin{itemize}
-		\item Violations have average legal cost of \$50K per text, and this customer routinely sends 100,000+ texts
+		\item Applied spec-first workflow to AI-assisted development for shared contract in human and AI reviews
+		\item Protected high volume (100k+ texts routinely) sender against significant liability (\$50k per violation)
 		\item Coordinated with Privacy/Legal teams to ensure sufficient client protection from known prior litigators
 		\item Built Lambda to store phone numbers of known serial litigators in DynamoDB
 		\item Added logic to phone number subscription and text message delivery backends to check against this database
 		\item Provisioned GCP Cloud Task to unsubscribe phone numbers if there is a match with known serial litigator
 	\end{itemize}
-	\item Tech lead for new text messaging API built with Amazon Web Services to replace legacy service in GCP
+	\item Pioneered using AI to analyze on-call issues, identify recurring root-cause patterns, and generate targeted fixes
+		\item Developed custom AI skills for code reviews using loops of two sub-agents debating code changes
+\item Tech lead for new text messaging API built with Amazon Web Services to replace legacy service in GCP
 	\begin{itemize}
-		\item Applied spec-first workflow to AI-assisted development for shared contract in human and AI reviews
 		\item Authored spec outlining how texts are made in API contract, stored in DynamoDB, and handled by Pulsar
 		\item Built CRUD service in Spring Boot 3 to work alongside legacy process silently, allowing for smooth switchover
+		\item Designed to handle workload of 7 Million+ text message sends daily
 	\end{itemize}
 	\item Drove legacy-to-current email editor migration tool from R\&D stage to available publicly for customers
 	\begin{itemize}
-		\item Built translation layer between email formats to help move customers to newer email design editor
 		\item Improved speed of testing 8x, allowing for checking 20k+ test cases for pixel-by-pixel image similarity
-		\item Contributed to GCP-based cloud benchmark tooling rollout, including testing, devops, and Slack integration
 		\item Benchmarking uncovered 30+ client-breaking bugs in main email editor, leading to fixes for all customers
+		\item Built translation layer between email formats to help move customers to newer email design editor
+		\item Contributed to GCP-based cloud benchmark tooling rollout, including testing, devops, and Slack integration
 	\end{itemize}
 	\item Built and maintained Splunk dashboards to update team and leadership on project progress and issues
-	\item Pioneered using AI to analyze on-call issues, identify recurring root-cause patterns, and generate targeted fixes
 \end{itemize}}
 
 
@@ -156,13 +160,13 @@
 			\item Solved recurring testing pain-point, adopted by teams outside of Google Play under one month after release
 			\item Added to company-wide utilities for F1, Google's in-house distributed SQL database
 		\end{itemize}
-			\item Trained in interviewing candidates for Google's onsite interviews
-			\item  Coached and mentored junior engineers through technical hurdles and team communication challenges
-			\item Constructed end-to-end testing for Java-based data analytics pipelines, reducing development time
+		\item Trained in interviewing candidates for Google's onsite interviews
+		\item Coached and mentored junior engineers through technical hurdles and team communication challenges
+		\item Constructed end-to-end testing for Java-based data analytics pipelines, reducing development time
 		\begin{itemize}
 			\item Mocked service endpoints and GCP Spanner databases to run test hermetically
 		\end{itemize}
-			\item Produced data-diffing tool for filtered data to ensure privacy compliance
+		\item Produced data-diffing tool for filtered data to ensure privacy compliance
 		\begin{itemize}
 			\item Prepared developers for downstream data changes resulting from EU Digital Markets Act enforcement
 		\end{itemize}
