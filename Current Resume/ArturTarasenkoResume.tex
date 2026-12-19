@@ -110,7 +110,7 @@
 \section{Skills}
 
 \cvitem{Languages}{Java, Python, PHP, JavaScript, TypeScript, Go, SQL, NoSQL, C\texttt{\#}}
-\cvitem{Infra}{Amazon Web Services (DynamoDB, CDK, Lambda, S3, API Gateway), Google Cloud Platform (Spanner, BigQuery), Terraform, Splunk, Argo CD, Jenkins, Kubernetes, Docker}
+\cvitem{Infra}{Amazon Web Services (DynamoDB, CDK, Lambda, S3, API Gateway), Google Cloud Platform (Spanner, BigQuery), Terraform, Splunk, Argo CD, Jenkins, Kubernetes, Docker, Github Actions, Buildkite}
 \cvitem{Eventing}{Apache Pulsar, Apache Kafka, Protocol Buffers, gRPC, MongoDB}
 \cvitem{Frameworks}{Spring Boot, Node.js, React, ASP.NET, AngularJS}
 \cvitem{Testing}{Mocha, Bazel, ESLint, Puppeteer, Typescript-ESLint, Mockito}
@@ -120,7 +120,20 @@
 %----------------------------------------------------------------------------------------
 
 \section{Professional Experience}
-%\cventry{March 2021 - January 2022}{Software Engineer}{\textsc{Itential, Inc.}}{Atlanta, GA}{}{
+\cventry{September 2026 - December 2026}{Senior Software Engineer}{Vanta}{Atlanta, GA}{Developer Experience}{
+\begin{itemize}
+	\item Led migration of staging deploy pipeline for large TypeScript monorepo from GitHub Actions to Buildkite
+	\begin{itemize}
+		\item Ported parallel Docker builds of 90 images, post-merge check gates, and production promotion tags
+		\item Enabled Vanta to keep deploying changes through GitHub Actions outages
+	\end{itemize}
+	\item Built production rollback pipeline as the go-to incident mitigation mechanism
+	\begin{itemize}
+		\item Closed gap where rolling back to merged-but-unreleased commit could roll production forward
+	\end{itemize}
+	\item Contributed to overall effort to improve CI stability and 10X PR throughput to 1k+ PRs per day
+\end{itemize}}
+
 \cventry{May 2024 - May 2026}{Senior Software Engineer}{Intuit Mailchimp}{Atlanta, GA}{Messaging Platform}{
 \begin{itemize}
 	\item Tech lead for anti-spam legal compliance tooling, preventing significant legal liability for high value customer
@@ -150,6 +163,7 @@
 	\item Built and maintained Splunk dashboards to update team and leadership on project progress and issues
 \end{itemize}}
 
+\pagebreak
 
 \cventry{March 2022 - March 2024}{Software Engineer III (L4)}{Google}{Atlanta, GA}{Play Analytics Engineering Productivity}{
 	\begin{itemize}
@@ -171,10 +185,6 @@
 			\item Prepared developers for downstream data changes resulting from EU Digital Markets Act enforcement
 		\end{itemize}
 \end{itemize}}
-
-\pagebreak
-
-
 
 \cventry{March 2021 - January 2022}{Software Engineer}{Itential}{Atlanta, GA}{Labs}{
 	\begin{itemize}
@@ -225,103 +235,11 @@
 
 \section{Education}
 
-%\cventry{2015 - 2018}{Bachelor of Computer Science}{Georgia Institute of Technology}{}{\textit{GPA: 3.38}}{
 \cventry{August 2015 - May 2018}{Bachelor of Science in Computer Science}{Georgia Institute of Technology}{Atlanta, GA}{}{
 \begin{itemize}
-%\item Major GPA: 3.12, Overall GPA: 3.09
 \item Specializations in Theory and Intelligence
 \item Honors Program
 \item Semester study abroad at Hong Kong University of Science and Technology
-%\item Graduated one year early
-%\item Won Most Scalable and Ready for Market Hack at HackGT
-%\item Relevant Coursework
-%\begin{itemize}
-%\item Advanced Algorithms
-%\item Natural Language Processing (at Hong Kong University of Science and Technology)
-%\item Introduction to Artificial Intelligence (at Hong Kong University of Science and Technology)
-%\item Automata and Complexity
-%\end{itemize}
 \end{itemize}}
-
-% \section{Personal Projects}
-
-% \cventry{April 2017}{TweetLike}{Final project in Fundamentals of Artificial Intelligence}{}{}{
-%     \begin{itemize}
-%         \item Generated tweets to sound like any Twitter user with Markov chain library and Twitter API
-%     \end{itemize}
-% }
-
-% \cventry{January 2017}{Emojipastafy}{Uncommon Hacks 2017}{}{}{
-%     \begin{itemize}
-%         \item Utilized Python NLP library to intelligently add emojis to input text to make "emojipastas"
-%     \end{itemize}
-% }
-
-% \cventry{October 2016}{BigBackUp}{HackGT 2016}{}{}{
-%     \begin{itemize}
-%         \item Leveraged Youtube's unlimited uploads by converting files into encrypted video and uploading
-%         \item Won Most Scalable and Ready for Market Hack
-%     \end{itemize}
-% }
-
-%\section{Internships}
-
-%\cventry{Summer 2017}{Techstar Intern}{\textsc{Ultimate Software}}{Weston, Florida}{}{
-%\cventry{May 2017 - August 2017}{Software Engineering Intern}{Ultimate Software}{Weston, FL}{}{
-%\begin{itemize}
-%\item Improved payroll tax management suite that managed, calculated, and e-filed for clients
-% \begin{itemize}
-% \item Managed, calculated, and e-filed payroll tax for clients
-% \item Operated for all layers of federal, state, and local tax
-% \end{itemize}
-%\item Embedded alongside full-time developers in Kanban Agile environment
-% \begin{itemize}
-% \item Code sent to production
-% \item Visual Studio 2017, TeamCity, JIRA in workflow
-% \end{itemize}
-%\item Full-stack with \texttt{C\#} for frontend and tax logic and SQL backend
-%\begin{itemize}
-%\item \texttt{C\#} for frontend and tax logic
-%\item SQL backend
-%\end{itemize}
-%\end{itemize}}
-
-%\cventry{Summer 2016}{Intern}{\textsc{The Home Depot}}{Marietta, Georgia}{}{
-%\cventry{May 2016 - August 2016}{Software Engineering Intern}{The Home Depot}{Marietta, GA}{}{
-%\begin{itemize}
-%\item Replaced costly manual faxing between attorneys with Angular web app supplier onboarding tool
-%\begin{itemize}
-%\item Saved over \$100,000 per year and adopted by every single supplier for The Home Depot
-%\end{itemize}
-%\item Replaced COBOL finance tool with Angular web app using microservice architecture
-% \begin{itemize}
-% \item Decreased human error through automation
-% \end{itemize}
-% \item Collaborated with full-time developers in Extreme Programming (XP) framework
-% \begin{itemize}
-% \item Code sent to production
-% \item Implemented AngularJS, Java, and DB2 in a test-driven development environment
-% \item Tested continuously with strict test-driven development
-% \end{itemize}
-%\item Implemented AngularJS, Java, and DB2 in a test-driven development environment
-% \item AngularJS frontend, Java middleware, and DB2 backend
-%\begin{itemize}
-%\item AngularJS frontend
-%\item Java and DB2 backend
-%\end{itemize}
-%\end{itemize}}
-
-%\cventry{2014 - 2015}{Intern}{\textsc{ROKA/Blind Fox Studio}}{Marietta, Georgia}{}{
-%\begin{itemize}
-%\item Helped build games during Ludum Dares (hackathons for games)
-%\item HackGT originated startup
-%\end{itemize}
-%}
-
-%\cventry{Spring 2014}{Intern}{\textsc{NCR Corp}}{Duluth, Georgia}{}{
-%\begin{itemize}
-%\item Studied proprietary ATM systems at Quality Assurance department
-%\end{itemize}
-%}
 
 \end{document}
